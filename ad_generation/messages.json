@@ -1,0 +1,10 @@
+[
+  {
+    "role": "system",
+    "content": "Generate HTML code from the following description. Keep all stats and facts accurate. Wrap your answer with      ```html\n```"
+  },
+  {
+    "role": "user",
+    "content": "I now want to generate a hitting the brick game in H5. The background is gradient white to blue (bottom to top). The top half of the screen is scattered with rectangular brown bricks. There is a white bouncing platform moving left and right at 1/5 height bottom of the screen. There is a small ball, which is stored at ./assets/ball.png. The ball should be reflected when it hits the bouncing platform, and the ball should eliminate bricks and be reflected when it hits bricks. The ball is reflected when it hits the sides and the top of the screen. The ball should fall off screen if it hits the bottom of the screen. There is a counter on the top right of the screen counting how many bricks are eliminated. If the ball falls out of the screen from the bottom, show a end screen displaying the count of blocks eliminated and say \"You Lose\" at the center of the screen."
+  }
+]
